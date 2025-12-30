@@ -1,0 +1,3 @@
+[2025-12-30:59:54] User menjalankan program Latihan 4
+[2025-12-30:00:34] User menjalankan program Latihan 4
+[2025-12-30 16:02:37] User menjalankan program Latihan 4
